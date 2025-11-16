@@ -1,5 +1,5 @@
-//Kushal Sharma (13856)
-package com.bookhub.model;
+//Lakhan Dhaker (15178)
+package com.bookstore.model;
 
 import jakarta.persistence.*;
 

@@ -1,12 +1,13 @@
-//Kushal Sharma (13856)
-package com.bookhub.dao;
+//Lakhan Dhaker (15178)
+package com.bookstore.dao;
 
-import com.bookhub.model.Book;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
+
+import com.bookstore.model.Book;
 
 import java.util.List;
 

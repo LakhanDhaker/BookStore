@@ -1,8 +1,9 @@
-//Kushal Sharma (13856)
-package com.bookhub.controller;
+//Lakhan Dhaker (15178)
+package com.bookstore.controller;
 
-import com.bookhub.model.Book;
-import com.bookhub.service.BookService;
+import com.bookstore.model.Book;
+import com.bookstore.service.BookService;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

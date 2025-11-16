@@ -1,8 +1,9 @@
-//Kushal Sharma (13856)
-package com.bookhub.service;
+//Lakhan Dhaker (15178)
+package com.bookstore.service;
 
-import com.bookhub.dao.BookDAO;
-import com.bookhub.model.Book;
+import com.bookstore.dao.BookDAO;
+import com.bookstore.model.Book;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
